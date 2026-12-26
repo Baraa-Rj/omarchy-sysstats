@@ -1,0 +1,18 @@
+{
+  "tooltip": "المعالج والذاكرة — انقر للتفاصيل، وانقر بالزر الأيمن لفتح btop",
+  "title": "النظام",
+  "percent": "%1٪",
+  "cpu": "المعالج",
+  "memory": "الذاكرة",
+  "swap": "ذاكرة التبديل",
+  "ofGib": "%1 من %2 GiB",
+  "temperature": "حرارة المعالج",
+  "celsius": "%1 °C",
+  "load": "متوسط الحمل",
+  "uptime": "مدة التشغيل",
+  "durationDays": "%1 ي %2 س %3 د",
+  "durationHours": "%1 س %2 د",
+  "topProcesses": "أكثر العمليات نشاطًا",
+  "reading": "جارٍ القراءة…",
+  "openMonitor": "افتح btop"
+}

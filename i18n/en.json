@@ -1,0 +1,18 @@
+{
+  "tooltip": "CPU and memory — click for details, right-click to open btop",
+  "title": "System",
+  "percent": "%1%",
+  "cpu": "CPU",
+  "memory": "Memory",
+  "swap": "Swap",
+  "ofGib": "%1 of %2 GiB",
+  "temperature": "CPU temperature",
+  "celsius": "%1 °C",
+  "load": "Load average",
+  "uptime": "Uptime",
+  "durationDays": "%1 d %2 h %3 min",
+  "durationHours": "%1 h %2 min",
+  "topProcesses": "Busiest processes",
+  "reading": "Reading…",
+  "openMonitor": "Open btop"
+}

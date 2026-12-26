@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "baraa.sysstats",
+  "name": "System Stats",
+  "version": "1.0.0",
+  "author": "baraa",
+  "description": "CPU and memory use in the bar, with temperature, load, uptime and the busiest processes in a popup",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "System Stats",
+    "description": "CPU and memory use; click for details, right-click for btop",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
